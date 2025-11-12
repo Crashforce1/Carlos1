@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8" />
+    <title>Ballandoior — Guide</title>
+    <style>
+        :root{
+            --gold: #D4AF37;
+            --bg: #000000;
+            --card: #111;
+            --border: hsl(0, 0%, 20%);
+            --text: #E5E7EB;
+        }
+        body{
+            margin:0;
+            font-family: Arial, sans-serif;
+            background:var(--bg);
+            color:var(--text);
+            line-height:1.6;
+        }
+        header, main, footer{max-width:1100px;margin:auto;padding:20px;}
+        h1{color:var(--gold);margin:0;}
+        h2,h3{color:var(--gold);}
+        nav ul{display:flex;gap:15px;list-style:none;padding:0;}
+        nav a{color:var(--gold);text-decoration:none;}
+        nav a:hover{text-decoration:underline;}
+        .card{background:var(--card);border:1px solid var(--border);padding:16px;border-radius:8px;margin-bottom:20px;}
+        .grid{display:grid;gap:20px;}
+        .two-col{grid-template-columns:2fr 1fr;}
+        @media(max-width:800px){.two-col{grid-template-columns:1fr;}}
+        footer{border-top:1px solid var(--border);font-size:14px;text-align:center;}
+        ul{margin-left:20px;}
+        pre{background:#000;padding:10px;border-radius:5px;color:var(--text);}
+        .wireframe{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;}
+        .wf{border:1px dashed var(--border);height:50px;display:flex;align-items:center;justify-content:center;color:#777;}
+        @media(max-width:700px){.wireframe{grid-template-columns:1fr;}}
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Ballandoior</h1>
+        <p>En kritisk guide: vad är det, varför vissa säger att det är "riggat" och varför det egentligen inte spelar stor roll.</p>
+        <nav>
+            <ul>
+                <li><a href="#intro">Introduktion</a></li>
+                <li><a href="#history">Historik</a></li>
+                <li><a href="#rigged">Riggat?</a></li>
+                <li><a href="#unimportant">Oimportant</a></li>
+                <li><a href="#projectplan">Projektplan</a></li>
+                <li><a href="#conclusion">Slutsats</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="grid two-col">
+        <div>
+            <section id="intro" class="card">
+                <h3>Introduktion</h3>
+                <p>Ballandoior är en informell utmärkelse som kan uppfattas som “riggad” och utan större betydelse — mer en extra trofé än ett mått på verklig skicklighet.</p>
+            </section>
+
+            <section id="history" class="card">
+                <h3>Historik & Ursprung</h3>
+                <p>Ballandoior började som en intern joke vid turneringar och spreds via sociala medier. Idag används det ofta i skämtsam eller ceremoniell form.</p>
+            </section>
+
+            <section id="rigged" class="card">
+                <h3>Varför många menar att det är riggat</h3>
+                <p>Subjektiva jurys, publikfavoriter och sociala faktorer påverkar utdelningen mer än ren statistik.</p>
+            </section>
+
+            <section id="unimportant" class="card">
+                <h3>Varför priset är oviktigt</h3>
+                <p>Det är en gimmick. Den verkliga skickligheten syns i långsiktig statistik och turneringsresultat, inte i enstaka utdelningar.</p>
+            </section>
+
+            <section id="examples" class="card">
+                <h3>Exempel</h3>
+                <ul>
+                    <li>Spelare A vann efter två matcher men var inte konsekvent.</li>
+                    <li>Publikens favoriter får ofta mer uppmärksamhet.</li>
+                    <li>Timing och underhållning kan slå skicklighet.</li>
+                </ul>
+            </section>
+
+            <section id="projectplan" class="card">
+                <h3>Projektplan V38–V43</h3>
+                <p>
+                    V38: Research <br>
+                    V39: Wireframe & sitemap <br>
+                    V40: Alfa-version <br>
+                    V41: Beta-version <br>
+                    V42: Release Candidate <br>
+                    V43: Slutlig leverans
+                </p>
+            </section>
+
+            <section id="design" class="card">
+                <h3>Stilmallar & Design</h3>
+                <pre>
+-- Primary: #D4AF37
+-- Background: #000000
+-- Text: #E5E7EB
+                </pre>
+            </section>
+
+            <section id="sitemap" class="card">
+                <h3>Sitemap</h3>
+                <p>- Startsida<br>- Historik<br>- Analys<br>- Exempel<br>- Projektplan<br>- Dokumentation</p>
+            </section>
+
+            <section id="wireframe" class="card">
+                <h3>Wireframe</h3>
+                <div class="wireframe">
+                    <div class="wf">Header</div>
+                    <div class="wf">Hero</div>
+                    <div class="wf">Nav</div>
+                    <div class="wf" style="grid-column:span 2">Content</div>
+                    <div class="wf">Sidebar</div>
+                    <div class="wf" style="grid-column:span 3">Footer</div>
+                </div>
+            </section>
+
+            <section id="testing" class="card">
+                <h3>Testplan</h3>
+                <ol>
+                    <li>Testa funktion på mobil/dator</li>
+                    <li>Användartest: begriplighet</li>
+                    <li>Kontrollera länkar/bilder</li>
+                </ol>
+            </section>
+
+            <section id="documentation" class="card">
+                <h3>Dokumentation</h3>
+                <p>Arbetslogg, versionshantering (Alfa, Beta, RC) och källförteckning.</p>
+            </section>
+
+            <section id="conclusion" class="card">
+                <h3>Slutsats</h3>
+                <p>Ballandoior är ett kul pris men inte viktigt — mer en social markör än ett mått på skicklighet.</p>
+            </section>
+        </div>
+
+        <aside>
+            <div class="card">
+                <h3>Snabbfakta</h3>
+                <ul>
+                    <li>Typ: Ceremoniell pris</li>
+                    <li>Betydelse: Låg</li>
+                    <li>Riggat: Socialt, ej olagligt</li>
+                </ul>
+            </div>
+            <div class="card">
+                <h3>Status (V38–V43)</h3>
+                <p>Research → Wireframe → Alfa → Beta → RC → Leverans</p>
+            </div>
+        </aside>
+    </main>
+
+    <footer>
+        <p>© 2025 Ballandoior-guide | Alla källor dokumenteras vid publicering</p>
+    </footer>
+</body>
+</html>
